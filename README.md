@@ -47,7 +47,7 @@ Tampilan daftar produk diubah menjadi `GridView` untuk tata letak seperti market
 Saya menggunakan `Hero` widget untuk animasi transisi gambar yang halus dari halaman utama ke halaman detail item.
 
 **Screenshot Animasi Hero:**
-![Animasi Hero](![alt text](assets/images/image-1.png))
+![Animasi Hero](![alt text](assets/images/1.2.png))
 
 ### 6. Memecah Widget
 
